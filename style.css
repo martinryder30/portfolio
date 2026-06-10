@@ -1,0 +1,53 @@
+body{
+    margin:0;
+    padding:20px;
+    background:#f2f2f2;
+    font-family:"Times New Roman", serif;
+}
+
+.resume{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:20px;
+}
+
+h1{
+    margin-bottom:0;
+}
+
+.role{
+    margin-top:0;
+    font-style:italic;
+}
+
+.contact{
+    margin:10px 0 20px;
+}
+
+h2{
+    border-bottom:1px solid black;
+    padding-bottom:5px;
+    margin-top:25px;
+}
+
+.edu{
+    display:flex;
+    justify-content:space-between;
+}
+
+.right{
+    white-space:nowrap;
+}
+
+ul{
+    margin-top:5px;
+}
+
+a{
+    color:black;
+}
+
+p{
+    line-height:1.5;
+}
